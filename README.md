@@ -20,7 +20,7 @@
 ### `~ whoami`
 
 ```txt
-daniil vasilenko  ·  aka vxsetup / vxs / dvnk
+D V  ·  aka vxsetup / vxs / dvnk
 devops engineer  ·  based in krasnoyarsk
 ```
 
