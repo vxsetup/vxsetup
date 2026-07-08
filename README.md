@@ -56,7 +56,7 @@ i like clean setups, reproducible environments and things that just work.
 
 - [`nothing-os-desktop`](https://github.com/vxsetup/nothing-os-desktop) — nothing os inspired desktop
 - [`typeflow`](https://github.com/vxsetup/typeflow) — type flow
-- [`vxsetup.github.io`](https://github.com/vxsetup/vxsetup.github.io) — personal card
+- [`me`](https://vxsetup.github.io/me/) — personal card
 
 ---
 
