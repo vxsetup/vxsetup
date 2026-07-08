@@ -1,4 +1,4 @@
-# hrllo, world!
+# `> hrllo, world!`
 
 ```            
 > vxsetup_   
@@ -12,10 +12,11 @@
 
 ### `~ whoami`
 
-```txt
-D V ·  aka vxsetup / vxs / dvnk
-devops engineer  ·  based in krasnoyarsk
-```
+<p align="center">
+  <a href="https://github.com/vxsetup">
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=22&pause=1000&color=D71921&center=true&vCenter=true&width=500&lines=%3E+vxsetup_;%3E+devops+engineer_;%3E+based+in+krasnoyarsk_;%3E+automating+everything_" alt="typing" />
+  </a>
+</p>
 
 ---
 
@@ -62,4 +63,6 @@ i like clean setups, reproducible environments and things that just work.
 
 <sub>`echo "thanks for stopping by"`</sub>
 
-![vxsetup stats](https://github-readme-stats.vercel.app/api?username=vxsetup&show_icons=true&theme=dark&hide_border=true&bg_color=0d1117&icon_color=d71921&title_color=ffffff&text_color=c8c8c8)
+<p align="center">
+  <img src="https://readme-stats-eight-lyart.vercel.app/api?username=vxsetup&show_icons=true&theme=transparent&hide_border=true" alt="stats" />
+</p>
