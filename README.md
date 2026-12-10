@@ -21,7 +21,6 @@
 
 ```txt
 D V  ·  aka vxsetup / vxs / dvnk
-devops engineer  ·  based in krasnoyarsk
 ```
 
 ---
